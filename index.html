@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Соревнования по UFC — весовая категория 81 кг</title>
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --card:#ffffff;
+      --accent:#1f6feb;
+      --muted:#6b7280;
+      --border:#e6e9ef;
+      --radius:12px;
+      font-family: "Inter", Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#f3f5fb 0%,var(--bg) 100%);
+      color:#0f1724;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:28px;
+      display:flex;
+      justify-content:center;
+    }
+
+    .container{
+      width:100%;
+      max-width:900px;
+    }
+
+    header{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:20px;
+      box-shadow:0 6px 18px rgba(16,24,40,0.06);
+      margin-bottom:18px;
+    }
+    h1{
+      margin:0 0 6px 0;
+      font-size:20px;
+      letter-spacing:0.2px;
+    }
+    p.lead{
+      margin:0;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow:0 6px 18px rgba(16,24,40,0.04);
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:12px;
+      font-size:15px;
+    }
+    thead th{
+      text-align:left;
+      padding:10px 12px;
+      font-weight:600;
+      color:#0b1220;
+      border-bottom:1px solid var(--border);
+    }
+    tbody td{
+      padding:12px;
+      border-bottom:1px dashed #eef2f6;
+      vertical-align:middle;
+    }
+
+    .fighter{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+    .avatar{
+      width:72px;
+      height:72px;
+      border-radius:8px;
+      background:linear-gradient(180deg,#eef3ff,#fff);
+      border:1px solid #e8edf8;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+      flex-shrink:0;
+    }
+    .avatar img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+    .name{
+      font-weight:600;
+    }
+    .meta{
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .note{
+      margin-top:12px;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    @media (max-width:640px){
+      .avatar{ width:56px; height:56px }
+      thead th, tbody td { padding:10px; font-size:14px }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Соревнования по UFC — весовая категория 81 кг</h1>
+      <p class="lead">Таблица бойцов
+      </p>
+    </header>
+
+    <section class="card" aria-labelledby="table-title">
+      <h2 id="table-title" style="margin:0 0 10px 0; font-size:16px;">Список участников</h2>
+
+      <table role="table" aria-label="Таблица участников соревнований">
+        <thead>
+          <tr>
+            <th>Боец</th>
+            <th>Размах рук (см)</th>
+            <th>Рост (см)</th>
+            <th>характеристика</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="fighter">
+                <div class="avatar" title="Ибраимов Сайит">
+                  <img src="c:\Users\317pc8\Downloads\Саку.jpeg" alt="Сайит" />
+                </div>
+                <div>
+                  <div class="name">Ибраимов Сайит</div>
+                  <div class="meta">Категория: 81 кг</div>
+                </div>
+              </div>
+            </td>
+            <td>175</td> 
+            <td>183</td>
+            <td>Опытный ударник.</td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="fighter">
+                <div class="avatar" title="Хабиб">
+                  <img src="c:\Users\317pc8\Downloads\Хаба.jpeg" alt="Хабиб" />
+                </div>
+                <div>
+                  <div class="name">Хабиб Нурмагомедов</div>
+                  <div class="meta">Категория: 81 кг</div>
+                </div>
+              </div>
+            </td>
+            <td>178</td> 
+            <td>186</td>
+            <td>Известный борец.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p class="note">
+      С досрочным решений судей
+      Выиграл обсалютный чемпион Ибраимов Сайит
+      </p>
+    </section>
+  </div>
+</body>
+</html>
